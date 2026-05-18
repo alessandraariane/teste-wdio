@@ -53,12 +53,16 @@ export const config = {
     capabilities: [{
         // Configurações para aplicação hibrida
         platformName: 'Android',
-        browserName: 'Chrome',
-        'appium:deviceName': 'Pixel 4',
-        'appium:platformVersion': '11.0',
+
+        'appium:deviceName': 'Android Emulator', 
+
         'appium:automationName': 'UiAutomator2',
-        'appium:chromedriverAutodownload': true
-        'appium:chromedriverrExecutable': chromedriver-mobile/chromedriver'
+
+        'appium:app': './app/native-demo-app.apk', 
+
+        'appium:appWaitActivity': 'com.wdiodemoapp.MainActivity'
+
+    
     }],
 
     //

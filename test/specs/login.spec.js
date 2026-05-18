@@ -1,6 +1,6 @@
 // Arquivo: test/specs/login.spec.js
 
-import LoginScreen from '../screens/login.screen.js';
+import LoginScreen from './screens/login.screen.js';
 
 describe('Fluxo de Autenticação do App', () => {
     
